@@ -75,3 +75,4 @@ ML/external-API call later without changing the controller or frontend contract.
 - Crop rotation planner and yield/income prediction models
 - Hindi voice assistant using the Web Speech API
 - Push/SMS notifications for task reminders
+# KhetSetu
